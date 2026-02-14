@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>AI YouTube Otomasyon</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="apple-touch-icon" href="/static/icon.png">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>🎬 YouTube Otomasyonu</h1>
+            <p class="subtitle">AI-Powered Video Creation</p>
+        </header>
+
+        <!-- Stats Cards -->
+        <div class="stats-grid" id="stats">
+            <div class="stat-card">
+                <div class="stat-value" id="total-videos">-</div>
+                <div class="stat-label">Toplam Video</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="uploaded-videos">-</div>
+                <div class="stat-label">Yüklenen</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="today-videos">0</div>
+                <div class="stat-label">Bugün</div>
+            </div>
+        </div>
+
+        <!-- Control Panel -->
+        <div class="card">
+            <h2>🎮 Kontrol Paneli</h2>
+            
+            <!-- Mode Selection -->
+            <div class="mode-selector">
+                <button class="mode-btn active" data-mode="auto">
+                    <span class="emoji">🤖</span>
+                    <span>Otomatik</span>
+                    <small>Google Trends</small>
+                </button>
+                <button class="mode-btn" data-mode="manual">
+                    <span class="emoji">✏️</span>
+                    <span>Manuel</span>
+                    <small>Konuları Seç</small>
+                </button>
+            </div>
+
+            <!-- Manual Input (Hidden by default) -->
+            <div class="manual-input" id="manual-input" style="display: none;">
+                <label>Video Konuları (virgülle ayırın):</label>
+                <input type="text" id="custom-trends" placeholder="Örn: Yapay Zeka, ChatGPT, Tesla">
+                <small>En fazla 3 konu girin</small>
+            </div>
+
+            <!-- Start Button -->
+            <button class="btn btn-primary btn-large" id="start-btn">
+                <span class="btn-icon">▶️</span>
+                <span class="btn-text">Başlat</span>
+            </button>
+
+            <!-- Progress Section -->
+            <div class="progress-section" id="progress-section" style="display: none;">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+                </div>
+                <div class="progress-text" id="progress-text">Başlatılıyor...</div>
+                <div class="progress-percentage" id="progress-percentage">0%</div>
+            </div>
+        </div>
+
+        <!-- Results -->
+        <div class="card" id="results-card" style="display: none;">
+            <h2>✅ Oluşturulan Videolar</h2>
+            <div id="results-list"></div>
+        </div>
+
+        <!-- Today's Videos -->
+        <div class="card">
+            <h2>📺 Bugünün Videoları</h2>
+            <div id="today-list">
+                <p class="empty-state">Henüz video yok</p>
+            </div>
+        </div>
+
+        <!-- Settings -->
+        <div class="card settings-card">
+            <h3>⚙️ Ayarlar</h3>
+            <button class="btn btn-secondary" id="test-btn">🔌 Bağlantıları Test Et</button>
+            <button class="btn btn-secondary" id="refresh-btn">🔄 Yenile</button>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p>Powered by Claude AI + OpenAI</p>
+            <p class="version">v1.0.0</p>
+        </footer>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div id="toast" class="toast"></div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

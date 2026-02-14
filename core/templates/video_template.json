@@ -1,0 +1,78 @@
+{
+  "video_settings": {
+    "resolution": "1080p",
+    "fps": 30,
+    "duration_seconds": 90,
+    "format": "mp4",
+    "codec": "libx264",
+    "audio_codec": "aac"
+  },
+  "style": {
+    "theme": "modern_minimal",
+    "color_scheme": {
+      "primary": "#2C3E50",
+      "secondary": "#3498DB",
+      "accent": "#E74C3C",
+      "background": "#ECF0F1",
+      "text": "#FFFFFF"
+    },
+    "fonts": {
+      "title": "DejaVuSans-Bold",
+      "subtitle": "DejaVuSans",
+      "body": "DejaVuSans"
+    }
+  },
+  "audio": {
+    "voice_model": "alloy",
+    "speed": 1.0,
+    "pitch": 1.0,
+    "volume": 0.8,
+    "background_music": false,
+    "music_volume": 0.2
+  },
+  "visual": {
+    "image_count": 4,
+    "transition_duration": 1.0,
+    "transition_type": "fade",
+    "text_overlay": true,
+    "subtitle": true,
+    "subtitle_style": {
+      "font_size": 40,
+      "color": "#FFFFFF",
+      "background_color": "rgba(0, 0, 0, 0.5)",
+      "position": "bottom"
+    }
+  },
+  "thumbnail": {
+    "width": 1280,
+    "height": 720,
+    "title_font_size": 80,
+    "title_color": "#FFFFFF",
+    "background_overlay": "rgba(0, 0, 0, 0.6)"
+  },
+  "content_structure": {
+    "intro": {
+      "duration_percent": 15,
+      "show_title": true,
+      "hook_required": true
+    },
+    "main_content": {
+      "duration_percent": 70,
+      "sections": 3,
+      "bullet_points_per_section": 2
+    },
+    "conclusion": {
+      "duration_percent": 15,
+      "call_to_action": true,
+      "end_screen": true
+    }
+  },
+  "youtube_settings": {
+    "category_id": "28",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "embeddable": true,
+    "license": "youtube",
+    "public_stats_viewable": true
+  }
+}

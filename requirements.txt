@@ -1,0 +1,42 @@
+# Web Dashboard Requirements
+
+# Flask Framework
+Flask==3.0.0
+Flask-CORS==4.0.0
+gunicorn==21.2.0
+
+# Core Dependencies (from main project)
+python-dotenv==1.0.0
+anthropic==0.18.1
+openai==1.12.0
+pytrends==4.9.2
+
+# Video Generation
+moviepy==1.0.3
+Pillow==10.2.0
+pydub==0.25.1
+
+# YouTube API
+google-api-python-client==2.116.0
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+
+# Web Scraping & Research
+requests==2.31.0
+beautifulsoup4==4.12.3
+newspaper3k==0.2.8
+
+# Database
+sqlalchemy==2.0.25
+
+# Utilities
+pyyaml==6.0.1
+jsonschema==4.21.1
+tqdm==4.66.1
+
+# Image Generation (Optional)
+stability-sdk==0.8.4
+
+# Audio Processing
+scipy==1.12.0
+numpy==1.26.3
